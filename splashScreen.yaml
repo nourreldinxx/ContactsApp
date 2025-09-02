@@ -1,0 +1,9 @@
+flutter_native_splash:
+  android: true
+  ios: true
+  color: "29384D"
+  image: assets/images/routeLogo.png
+
+  android_12:
+    color: "29384D"
+    image: assets/images/routeLogo.png
